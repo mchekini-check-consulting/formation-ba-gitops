@@ -45,6 +45,8 @@ prometheus:
     scrapeConfigSelectorNilUsesHelmValues: false
 
     retention: 10d
+    # Volume EBS 10Gi = zone fixe : prioritaire sur les pods sans volume (platform-priorities)
+    priorityClassName: stateful-high
     resources:
       requests:
         cpu: 100m

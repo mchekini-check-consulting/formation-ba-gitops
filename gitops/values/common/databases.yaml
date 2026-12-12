@@ -23,6 +23,9 @@ databases:
     awsCliImage: amazon/aws-cli:2.38.2   # envoi des dumps vers S3
     instances: 3
     enablePDB: true
+    # PriorityClass (tools.platform-priorities) : volume EBS = zone fixe, prioritaire
+    # sur les pods sans volume. Lu par pg-lib >= 0.3.0 (ignoré par 0.2.0).
+    priorityClassName: stateful-high
     storage: 2Gi             # ne peut qu'augmenter (StorageClass gp3)
     superuser: false         # Secret <nom>-superuser (postgres), pour CloudBeaver
     initdb:                  # base et rôle créés à la création du cluster (non modifiables ensuite)

@@ -1,0 +1,9 @@
+apiVersion: v2
+name: cloudbeaver
+description: >-
+  CloudBeaver Community Edition (client SQL web). Chart maison : DBeaver ne publie
+  pas de chart Helm pour l'édition CE (celui de cloudbeaver-deploy vise l'édition EE).
+  0.2.0 : priorityClassName.
+type: application
+version: 0.2.0
+appVersion: "26.2.2"

@@ -52,3 +52,15 @@ env:
       secretKeyRef:
         name: sonarqube-saml-idp
         key: certificate
+
+# Volume EBS 5Gi = zone fixe : prioritaire sur les pods sans volume (platform-priorities)
+priorityClassName: stateful-high
+
+# Défaut du chart : 4096M réservés / 10240M max, pour ~1,9 Gi mesurés (12/12/2026) :
+# la moitié d'un t4g.large réservée pour rien. Réserve ramenée près de la conso réelle.
+# (cpu, ephemeral-storage : défauts du chart, fusionnés par Helm)
+resources:
+  requests:
+    memory: 2560M
+  limits:
+    memory: 4096M

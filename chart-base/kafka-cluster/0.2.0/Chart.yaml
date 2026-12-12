@@ -1,0 +1,7 @@
+apiVersion: v2
+name: kafka-cluster
+description: >-
+  Cluster Kafka KRaft (CR Kafka + KafkaNodePool), chart maison.
+  0.2.0 : nodePool.priorityClassName.
+type: application
+version: 0.2.0

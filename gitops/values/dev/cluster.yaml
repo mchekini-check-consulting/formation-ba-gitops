@@ -45,19 +45,19 @@ tools:
   plugin-barman-cloud:
     version: 0.8.1     # plugin v0.15.1
   sonarqube-db:
-    version: 0.2.0     # chart pg-cluster
+    version: 0.3.0     # chart pg-cluster
   sonarqube:
     version: 2026.5.1002
   sonarqube-config:
     version: 0.1.0     # chart maison chart-base/sonarqube-config
   cloudbeaver-db:
-    version: 0.2.0     # chart pg-cluster
+    version: 0.3.0     # chart pg-cluster
   cloudbeaver:
-    version: 0.1.0     # chart maison chart-base/cloudbeaver
+    version: 0.2.0     # chart maison chart-base/cloudbeaver
   kargo:
     version: 1.12.4
   keycloak-db:
-    version: 0.2.0     # chart pg-cluster
+    version: 0.3.0     # chart pg-cluster
   # keycloak et keycloak-config se montent ensemble : le tag de keycloak-config-cli
   # (chart-base/keycloak-config) suit la version de Keycloak (26.5.5 ici)
   keycloak:
@@ -71,19 +71,19 @@ tools:
   alloy-events:
     version: 1.14.3    # chart alloy
   grafana-db:
-    version: 0.2.0     # chart pg-cluster
+    version: 0.3.0     # chart pg-cluster
   grafana:
     version: 14.0.1    # Grafana 13.2.4
   grafana-dashboards:
     version: 0.1.6     # chart maison chart-base/grafana-dashboards
   mailpit:
-    version: 0.1.0     # chart maison chart-base/mailpit (Mailpit v1.32.0)
+    version: 0.2.0     # chart maison chart-base/mailpit (Mailpit v1.32.0)
   mailpit-auth:
-    version: 0.1.0     # chart mailpit (oauth2-proxy v7.15.5)
+    version: 0.2.0     # chart mailpit (oauth2-proxy v7.15.5)
   strimzi-operator:
     version: 1.3.1
   kafka-cluster:
-    version: 0.1.0     # chart maison chart-base/kafka-cluster
+    version: 0.2.0     # chart maison chart-base/kafka-cluster
   redpanda-console:
     version: 3.15.0
   redpanda-console-auth:
