@@ -30,3 +30,7 @@ persistence:
 ingress:
   enabled: true
   className: traefik
+
+# Workspace sur volume EBS = zone fixe : prioritaire sur les pods sans volume
+# (platform-priorities)
+priorityClassName: stateful-high

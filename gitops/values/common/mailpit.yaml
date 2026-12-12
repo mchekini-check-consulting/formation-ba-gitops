@@ -3,6 +3,9 @@
 # UI : https://mailpit.<env>.check-consulting.net (Application mailpit-auth, SSO Keycloak)
 mailpit:
   enabled: true
+  # E-mails sur volume EBS = zone fixe : prioritaire sur les pods sans volume
+  # (platform-priorities)
+  priorityClassName: stateful-high
   env:
     # Login SMTP non vérifié : chaque projet envoie avec SMTP_USER=<env>-<projet>
     # sans compte à créer ici
