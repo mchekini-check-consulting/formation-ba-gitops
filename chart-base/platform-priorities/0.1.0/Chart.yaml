@@ -1,0 +1,8 @@
+apiVersion: v2
+name: platform-priorities
+description: >-
+  PriorityClass de la plateforme (objets globaux au cluster). stateful-high :
+  pods liés à un volume EBS (zone fixe) ; ils préemptent les pods sans volume
+  (backends, gateways, frontends), qui peuvent aller sur un autre nœud.
+type: application
+version: 0.1.0

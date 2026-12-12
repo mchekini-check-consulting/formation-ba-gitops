@@ -35,6 +35,16 @@ syncPolicy:
 #     values/<common|env>/<outil>.yaml
 # Noms réservés (fichiers de values/) : cluster, access, databases.
 tools:
+  # PriorityClass de la plateforme (chart maison chart-base/platform-priorities) :
+  # stateful-high pour les pods liés à un volume EBS (zone fixe). Wave -5 : avant
+  # tout pod qui les référence (sinon le pod est refusé par l'API). Objets
+  # globaux au cluster : le namespace ne sert qu'à l'Application.
+  platform-priorities:
+    enabled: true
+    version: ""
+    namespace: kube-system
+    syncWave: "-5"
+    crds: false
   # Installé une première fois par bootstrap.sh (helm, crds.install=false), puis
   # l'Application argocd reprend la même release : ArgoCD se met à jour lui-même.
   # releaseName / namespace : identiques à bootstrap.sh.
