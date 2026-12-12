@@ -1,0 +1,6 @@
+dependencies:
+- name: pg-lib
+  repository: file://../../pg-lib/0.3.0
+  version: 0.3.0
+digest: sha256:735aadfeb350fab4b06545e53400faa472b45f20c4c46f6ac3d39fd784561002
+generated: "2026-12-12T21:47:22.2985614+01:00"

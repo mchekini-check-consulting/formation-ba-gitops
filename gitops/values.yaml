@@ -317,7 +317,7 @@ business:
   enabled: true
   # Charts maison de chart-base (même dépôt que chartBase de cluster.yaml)
   charts:
-    app: charts-ba-formations/0.9.6     # chart applicatif des projets (dont type: gateway, logs d'accès JSON, IP client réelle, composant sans tag ignoré, plugins Traefik du gateway, envFrom Secret ; e-mails de test : Mailpit central tools.mailpit)
+    app: charts-ba-formations/0.10.0    # chart applicatif des projets (dont type: gateway, logs d'accès JSON, IP client réelle, composant sans tag ignoré, plugins Traefik du gateway, envFrom Secret ; e-mails de test : Mailpit central tools.mailpit ; réservations par type, anti-affinité des backends, priorité des bases)
     pipelines: kargo-pipelines/0.4.1    # Project, Warehouse, Stages Kargo (1 Application/projet)
 
   # Dépôts métier : <github>/<projet>.git, branche lue par ArgoCD et écrite par Kargo
