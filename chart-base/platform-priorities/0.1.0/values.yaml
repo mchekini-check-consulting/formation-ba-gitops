@@ -1,0 +1,9 @@
+# Une PriorityClass par entrée. Aucune n'est globalDefault : un pod sans
+# priorityClassName garde la priorité 0.
+priorityClasses:
+  stateful-high:
+    value: 100000
+    preemptionPolicy: PreemptLowerPriority
+    description: >-
+      Pods liés à un volume EBS (bases CNPG, Kafka, Prometheus, Loki, SonarQube,
+      CloudBeaver, Mailpit) : ne peuvent pas changer de zone.

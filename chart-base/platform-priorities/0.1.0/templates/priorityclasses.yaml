@@ -1,0 +1,11 @@
+{{- range $name, $pc := .Values.priorityClasses }}
+---
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: {{ $name }}
+value: {{ required (printf "priorityClasses.%s.value requis" $name) $pc.value }}
+globalDefault: false
+preemptionPolicy: {{ $pc.preemptionPolicy | default "PreemptLowerPriority" }}
+description: {{ $pc.description | default "" | trim | quote }}
+{{- end }}

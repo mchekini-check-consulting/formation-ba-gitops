@@ -27,6 +27,8 @@ chartBase:
 # version = version du chart Helm
 #         = dossiers crd-base/<outil>/<version> et chart-base/<outil>/<version>
 tools:
+  platform-priorities:
+    version: 0.1.0     # chart maison chart-base/platform-priorities
   argocd:
     version: 10.9.6
   traefik:
